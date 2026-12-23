@@ -5,7 +5,9 @@ repo="$(cd "$(dirname "$0")" && pwd)"
 config="$HOME/.config"
 mkdir -p "$config"
 
-for app in driftwm umbriel fastfetch rmpc noctalia; do
+for dir in "$repo"/.config/*/; do
+  [ -d "$dir" ] || continue
+  app="$(basename "$dir")"
   src="$config/$app"
   dest="$repo/.config/$app"
 
