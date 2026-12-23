@@ -1,0 +1,395 @@
+[bar.default]
+background_opacity = 0.4999999888241291
+center = [ "clock", "widget_4" ]
+compositor_blur = false
+end = [
+    "privacy",
+    "weather",
+    "bar_2",
+    "widget_3",
+    "shipyard",
+    "button",
+    "mirror",
+    "mpvpaper",
+    "wallpaper",
+    "screenshot",
+    "bar",
+    "clipboard",
+    "notifications",
+    "tray",
+    "bluetooth",
+    "toggle",
+    "network",
+    "volume",
+    "brightness",
+    "battery",
+    "settings_2",
+    "control-center",
+    "session"
+]
+margin_ends = "0%"
+padding = 9
+radius = 0
+scale = 0.90000000596046448
+shadow = false
+start = [ "launcher", "cpu", "widget_2", "summary", "monitor", "updates", "media", "audio_visualizer", "workspaces" ]
+thickness = 22
+
+[calendar]
+
+[control_center.calendar]
+show_events_card = false
+
+[desktop_widgets]
+enabled = false
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
+[dock]
+auto_hide = true
+background_opacity = 0.24999999441206455
+compositor_blur = false
+cross_axis_padding = 0
+icon_size = 28
+item_spacing = 0
+launcher_custom_image = "/home/manatad/Pictures/icons/nixos.svg"
+launcher_position = "start"
+main_axis_padding = 1
+pinned = [
+    "librewolf",
+    "brave-browser",
+    "OpenTubeX",
+    "freedownloadmanager",
+    "thunderbird",
+    "org.telegram.desktop",
+    "antigravity",
+    "codium",
+    "Godot",
+    "android-studio",
+    "arduino",
+    "org.swi_prolog.swipl",
+    "org.gnome.Dia",
+    "drawio",
+    "virt-manager",
+    "vlc",
+    "app.rufin.rufin",
+    "DeckCraft",
+    "WordCraft",
+    "GridCraft",
+    "PdfCraft",
+    "ai.storyteller.figcraft",
+    "FilmCraft",
+    "EffectCraft",
+    "PhotoCraft",
+    "libresprite",
+    "rustdesk",
+    "com.obsproject.Studio",
+    "org.gnome.baobab",
+    "gparted",
+    "veracrypt"
+]
+radius_bottom_left = 12
+radius_bottom_right = 12
+radius_top_left = 12
+radius_top_right = 12
+reserve_space = false
+shadow = false
+show_dots = true
+
+[location]
+address = "Abuyog, Philippines"
+
+[lockscreen]
+blurred_desktop = true
+fingerprint = false
+transition = [ "disc" ]
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1", "lockscreen-login-box@HDMI-A-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "HDMI-A-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "eDP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[plugin_settings."3dprogramin/vscode"]
+clone_dir = "/home/manatad/github"
+panel_placement = "attached"
+
+[plugin_settings."cleboost/hotspot"]
+autostart = false
+interface = "wlo1"
+panel_position = "auto"
+password = "CALMMIND1"
+ssid = "[-_-;]<{ Pag pa load! }"
+
+[plugin_settings."conqazht/share-wifi"]
+panel_position = "auto"
+
+[plugin_settings."dmopp/nixos-updates"]
+flake_dir = "/home/shared/Calmchy-NixOS"
+update_command = "nixUpdate"
+
+[plugin_settings."gustav0ar/drive-health"]
+drives_placement = "attached"
+drives_position = "auto"
+system_collector_enabled = true
+
+[plugin_settings."ishan0121/shipyard"]
+manager_placement = "attached"
+manager_position = "top_right"
+
+[plugin_settings."kenn/keybind-cheatsheet"]
+compositor = "niri"
+
+[plugin_settings."noctalia/mpvpaper"]
+auto_pause = "off"
+extract_last_frame = false
+picker_position = "top_right"
+video_directory = "/home/manatad/Videos/Live-Wallpaper"
+
+[plugin_settings."nomadcxx/gslapper"]
+video_directory = "/home/manatad/Pictures/Live-Wallpaper"
+
+[plugin_settings."soul/umbriel-keybinds"]
+card_columns = 3
+config_path = "/home/manatad/.config/umbriel/config.toml"
+row_columns = 2
+scan_includes = true
+
+[plugins]
+enabled = [
+    "noctalia/mpvpaper",
+    "ishan0121/shipyard",
+    "vn1k/icons",
+    "ahmedhossamdev/sticky-notes",
+    "gustav0ar/drive-health",
+    "tordex/nvtop",
+    "kenn/keybind-cheatsheet",
+    "elijaharch/wl-screen-mirror",
+    "cleboost/hotspot",
+    "3dprogramin/vscode",
+    "dmopp/nixos-updates",
+    "0rz0rz0rz/umbriel-settings",
+    "noctalia/umbriel-companion",
+    "local/pomodoro-categories",
+    "adam-gassem/pomodoro-heatmap",
+    "muhammadessam/umbriel-monitor-control"
+]
+
+    [[plugins.source]]
+    kind = "git"
+    name = "official"
+
+    [[plugins.source]]
+    kind = "git"
+    name = "community"
+
+    [[plugins.source]]
+    kind = "path"
+    location = "/home/manatad/Downloads/pomodoro-heatmap2/"
+    name = "my-plugin"
+
+[shell]
+avatar_path = "/home/manatad/Pictures/icons/NixOS.png"
+clipboard_history_max_entries = 1000
+popup_shadows = false
+screen_time_enabled = true
+umbriel_audio_provider_enabled = true
+
+    [shell.launcher]
+    app_grid = true
+    pinned = [ "jupyterlab" ]
+
+    [shell.panel]
+    clipboard_placement = "attached"
+    clipboard_position = "top_right"
+    shadow = false
+    wallpaper_position = "top_right"
+
+    [shell.screenshot]
+    confirm_region = true
+    copy_to_clipboard = false
+    delete_clears_clipboard = false
+    directory = "/home/manatad/Pictures/Screenshots"
+    remember_last_region = true
+    show_cursor = true
+
+[theme]
+builtin = "Tokyo-Night"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "cava", "kitty" ]
+    community_ids = [
+        "antigravity",
+        "claude-code",
+        "opencode",
+        "telegram",
+        "driftwm",
+        "micro",
+        "fastfetch",
+        "obs",
+        "thunderbird",
+        "papirus-icons",
+        "thunar",
+        "konsole",
+        "oh-my-posh",
+        "tern"
+    ]
+
+[wallpaper]
+directory = "/home/manatad/Pictures/Wallpapers"
+favorite = []
+transition = [ "disc" ]
+
+    [wallpaper.default]
+    path = "/home/manatad/Pictures/Wallpapers/a-p-sXWEFqOTcMQ-unsplash.jpg"
+
+    [wallpaper.last]
+    path = "/home/manatad/.cache/noctalia/mpvpaper/_home_manatad_Videos_Live_Wallpaper_winter_cabin_by_the_lake_1920x1080_mp4.jpg"
+
+    [wallpaper.monitors.HDMI-A-1]
+    path = "/home/manatad/.cache/noctalia/mpvpaper/_home_manatad_Videos_Live_Wallpaper_winter_cabin_by_the_lake_1920x1080_mp4.jpg"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/manatad/.cache/noctalia/mpvpaper/_home_manatad_Videos_Live_Wallpaper_winter_cabin_by_the_lake_1920x1080_mp4.jpg"
+
+[widget.audio_visualizer]
+capsule = true
+show_wave = true
+show_when_idle = true
+
+[widget.bar]
+type = "ahmedhossamdev/sticky-notes:bar"
+
+[widget.bar_2]
+type = "noctalia/umbriel-companion:bar"
+
+[widget.button]
+type = "3dprogramin/vscode:button"
+
+[widget.clock]
+format = "{:%I:%M %p}"
+
+[widget.launcher]
+custom_image = "/home/manatad/Pictures/icons/NixOS.png"
+custom_image_colorize = true
+
+[widget.media]
+album_art_only = true
+circular_album_art = true
+rotate_album_art = true
+
+[widget.mirror]
+type = "elijaharch/wl-screen-mirror:mirror"
+
+[widget.monitor]
+type = "muhammadessam/umbriel-monitor-control:monitor"
+
+[widget.mpvpaper]
+type = "noctalia/mpvpaper:mpvpaper"
+
+[widget.network]
+custom_label = " "
+peek = true
+show_label = false
+vpn_status = "both"
+
+[widget.screenshot]
+custom_label = " "
+
+[widget.settings_2]
+type = "0rz0rz0rz/umbriel-settings:settings"
+
+[widget.shipyard]
+type = "ishan0121/shipyard:shipyard"
+
+[widget.summary]
+type = "gustav0ar/drive-health:summary"
+
+[widget.toggle]
+type = "cleboost/hotspot:toggle"
+
+[widget.tray]
+hidden = [ "Network" ]
+
+[widget.updates]
+type = "dmopp/nixos-updates:updates"
+
+[widget.widget_2]
+type = "tordex/nvtop:widget"
+
+[widget.widget_3]
+type = "vn1k/icons:widget"
+
+[widget.widget_4]
+type = "local/pomodoro-categories:widget"
