@@ -636,6 +636,7 @@ blur_popups = true
 blur_optimized = true
 opacity = 0.9
 match = {app_id = "^codium$"}
+default_maximize = true
 [[window_rule]]
 match = {app_id = "^opentubex$"}
 default_maximize = true
