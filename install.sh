@@ -5,12 +5,20 @@ repo="$(cd "$(dirname "$0")" && pwd)"
 config="$HOME/.config"
 mkdir -p "$config"
 
-for app in driftwm umbriel fastfetch rmpc; do
+for app in driftwm umbriel fastfetch rmpc noctalia; do
   src="$config/$app"
-  dest="$repo/$app"
+  dest="$repo/.config/$app"
 
   if [ -L "$src" ]; then
-    echo "skip $app: already a symlink"
+    target="$(readlink "$src")"
+    if [ "$target" = "$dest" ]; then
+      echo "ok $app: already linked"
+    elif [ -d "$dest" ] && { [ ! -e "$src" ] || [[ "$target" == "$repo"/* ]]; }; then
+      ln -sfn "$dest" "$src"
+      echo "relinked $app"
+    else
+      echo "skip $app: links to $target"
+    fi
     continue
   fi
 
@@ -21,9 +29,10 @@ for app in driftwm umbriel fastfetch rmpc; do
 
   if [ -d "$src" ]; then
     if [ -e "$dest" ]; then
-      mv "$src" "$src.backup.$(date +%s)"   # repo copy wins
+      mv "$src" "$src.backup.$(date +%s)"
     else
-      mv "$src" "$dest"                     # first time: move into repo
+      mkdir -p "$repo/.config"
+      mv "$src" "$dest"
     fi
   fi
 

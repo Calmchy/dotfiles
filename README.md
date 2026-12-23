@@ -8,6 +8,19 @@ Configs for:
 - rmpc
 - Noctalia v5
 
+## Layout
+
+```
+dotfiles/
+├── .config/       # active configs, linked into ~/.config
+├── .config-old/   # old configs kept for reference, not linked
+├── install.sh
+├── sync.sh
+└── README.md
+```
+
+Press Ctrl+H in Thunar to show hidden folders.
+
 ## Requirements
 
 The apps are **not** installed by this repo. Install them through your NixOS configuration first, along with `git`.
@@ -20,7 +33,7 @@ cd ~/dotfiles
 bash install.sh
 ```
 
-`install.sh` links each folder into `~/.config`. An existing folder is renamed to `<name>.backup.<number>` if the repo already has a copy. Folders managed by Home Manager are skipped.
+`install.sh` links each app folder in `.config/` into `~/.config`. Run it again if you move the repo. An existing folder is renamed to `<name>.backup.<number>` if the repo already has a copy. Folders managed by Home Manager are skipped.
 
 ## Load the Noctalia config
 
