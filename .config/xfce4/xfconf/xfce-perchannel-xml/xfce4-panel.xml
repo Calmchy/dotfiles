@@ -1,0 +1,269 @@
+<?xml version="1.1" encoding="UTF-8"?>
+
+<channel name="xfce4-panel" version="1.0">
+  <property name="configver" type="int" value="2"/>
+  <property name="panels" type="array">
+    <value type="int" value="1"/>
+    <property name="dark-mode" type="bool" value="true"/>
+    <property name="panel-1" type="empty">
+      <property name="autohide-behavior" type="uint" value="0"/>
+      <property name="background-rgba" type="array">
+        <value type="double" value="0.67920000000000025"/>
+        <value type="double" value="0.89514684684684687"/>
+        <value type="double" value="0.94333333333333336"/>
+        <value type="double" value="0.67567567567567566"/>
+      </property>
+      <property name="background-style" type="uint" value="1"/>
+      <property name="enter-opacity" type="uint" value="100"/>
+      <property name="icon-size" type="uint" value="16"/>
+      <property name="leave-opacity" type="uint" value="100"/>
+      <property name="length" type="double" value="100"/>
+      <property name="nrows" type="uint" value="1"/>
+      <property name="output-name" type="string" value="eDP"/>
+      <property name="plugin-ids" type="array">
+        <value type="int" value="1"/>
+        <value type="int" value="2"/>
+        <value type="int" value="4"/>
+        <value type="int" value="16"/>
+        <value type="int" value="15"/>
+        <value type="int" value="5"/>
+        <value type="int" value="10"/>
+        <value type="int" value="3"/>
+        <value type="int" value="9"/>
+        <value type="int" value="7"/>
+        <value type="int" value="6"/>
+        <value type="int" value="8"/>
+        <value type="int" value="12"/>
+        <value type="int" value="13"/>
+        <value type="int" value="14"/>
+        <value type="int" value="11"/>
+      </property>
+      <property name="position" type="string" value="p=6;x=0;y=0"/>
+      <property name="position-locked" type="bool" value="true"/>
+      <property name="size" type="uint" value="20"/>
+      <property name="span-monitors" type="bool" value="false"/>
+    </property>
+  </property>
+  <property name="plugins" type="empty">
+    <property name="plugin-1" type="string" value="whiskermenu">
+      <property name="button-icon" type="string" value="/home/manatad/Pictures/icons/NixOS.png"/>
+      <property name="button-single-row" type="bool" value="false"/>
+      <property name="button-title" type="string" value="Applications"/>
+      <property name="favorites" type="array">
+        <value type="string" value="librewolf.desktop"/>
+        <value type="string" value="thunderbird.desktop"/>
+        <value type="string" value="xfce4-file-manager.desktop"/>
+        <value type="string" value="xfce4-terminal-emulator.desktop"/>
+        <value type="string" value="virt-manager.desktop"/>
+      </property>
+      <property name="recent" type="array">
+        <value type="string" value="xfce-display-settings.desktop"/>
+        <value type="string" value="winbox.desktop"/>
+        <value type="string" value="blueman-manager.desktop"/>
+        <value type="string" value="plank.desktop"/>
+        <value type="string" value="org.gnome.seahorse.Application.desktop"/>
+        <value type="string" value="xfce4-terminal-emulator.desktop"/>
+        <value type="string" value="xfce4-terminal.desktop"/>
+        <value type="string" value="nm-connection-editor.desktop"/>
+        <value type="string" value="netbeans-8.2.desktop"/>
+        <value type="string" value="kitty.desktop"/>
+      </property>
+      <property name="show-button-icon" type="bool" value="true"/>
+      <property name="show-button-title" type="bool" value="true"/>
+    </property>
+    <property name="plugin-10" type="string" value="weather">
+      <property name="cache-max-age" type="int" value="172800"/>
+      <property name="forecast" type="empty">
+        <property name="days" type="int" value="5"/>
+        <property name="layout" type="int" value="1"/>
+      </property>
+      <property name="location" type="empty">
+        <property name="latitude" type="string" value="10.784116"/>
+        <property name="longitude" type="string" value="124.892321"/>
+        <property name="name" type="string" value="Leyte, Eastern Visayas"/>
+      </property>
+      <property name="msl" type="int" value="430"/>
+      <property name="offset" type="string" value="+08:00"/>
+      <property name="power-saving" type="bool" value="true"/>
+      <property name="round" type="bool" value="true"/>
+      <property name="scrollbox" type="empty">
+        <property name="animate" type="bool" value="true"/>
+        <property name="color" type="string" value="rgb(0,0,0)"/>
+        <property name="lines" type="int" value="1"/>
+        <property name="show" type="bool" value="true"/>
+        <property name="use-color" type="bool" value="true"/>
+      </property>
+      <property name="single-row" type="bool" value="true"/>
+      <property name="theme-dir" type="string" value="/nix/store/m8aya9lz8zrhdh2d5f7rg91pdi55j2r6-xfce4-weather-plugin-0.12.0/share/xfce4/weather/icons/liquid"/>
+      <property name="timezone" type="string" value="Asia/Manila"/>
+      <property name="tooltip-style" type="int" value="0"/>
+      <property name="units" type="empty">
+        <property name="altitude" type="int" value="0"/>
+        <property name="apparent-temperature" type="int" value="2"/>
+        <property name="precipitation" type="int" value="0"/>
+        <property name="pressure" type="int" value="0"/>
+        <property name="temperature" type="int" value="0"/>
+        <property name="windspeed" type="int" value="0"/>
+      </property>
+      <property name="labels" type="empty">
+        <property name="label0" type="int" value="3"/>
+      </property>
+    </property>
+    <property name="plugin-11" type="string" value="clock">
+      <property name="digital-format" type="string" value="%a %d %b, %R"/>
+      <property name="digital-layout" type="uint" value="3"/>
+      <property name="digital-time-format" type="string" value="%I:%M %p"/>
+      <property name="mode" type="uint" value="2"/>
+      <property name="show-meridiem" type="bool" value="true"/>
+      <property name="show-military" type="bool" value="false"/>
+      <property name="tooltip-format" type="string" value="%A %d %B %Y"/>
+      <property name="timezone" type="string" value="Asia/Manila"/>
+    </property>
+    <property name="plugin-12" type="string" value="separator">
+      <property name="expand" type="bool" value="false"/>
+      <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="plugin-13" type="string" value="actions">
+      <property name="appearance" type="uint" value="1"/>
+      <property name="ask-confirmation" type="bool" value="true"/>
+      <property name="button-title" type="uint" value="3"/>
+      <property name="items" type="array">
+        <value type="string" value="+lock-screen"/>
+        <value type="string" value="-switch-user"/>
+        <value type="string" value="-separator"/>
+        <value type="string" value="+suspend"/>
+        <value type="string" value="-hibernate"/>
+        <value type="string" value="-hybrid-sleep"/>
+        <value type="string" value="-separator"/>
+        <value type="string" value="+shutdown"/>
+        <value type="string" value="+restart"/>
+        <value type="string" value="-separator"/>
+        <value type="string" value="-logout"/>
+        <value type="string" value="+logout-dialog"/>
+      </property>
+      <property name="custom-title" type="string" value="Calmchy"/>
+    </property>
+    <property name="plugin-2" type="string" value="separator">
+      <property name="expand" type="bool" value="false"/>
+      <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="plugin-4" type="string" value="pager">
+      <property name="miniature-view" type="bool" value="false"/>
+      <property name="rows" type="uint" value="1"/>
+    </property>
+    <property name="plugin-5" type="string" value="separator">
+      <property name="expand" type="bool" value="true"/>
+      <property name="style" type="uint" value="0"/>
+      <property name="msl" type="int" value="0"/>
+      <property name="timezone" type="string" value=""/>
+      <property name="offset" type="string" value="+08:00"/>
+      <property name="cache-max-age" type="int" value="172800"/>
+      <property name="power-saving" type="bool" value="true"/>
+      <property name="units" type="empty">
+        <property name="temperature" type="int" value="0"/>
+        <property name="pressure" type="int" value="0"/>
+        <property name="windspeed" type="int" value="0"/>
+        <property name="precipitation" type="int" value="0"/>
+        <property name="altitude" type="int" value="0"/>
+        <property name="apparent-temperature" type="int" value="2"/>
+      </property>
+      <property name="round" type="bool" value="true"/>
+      <property name="single-row" type="bool" value="true"/>
+      <property name="tooltip-style" type="int" value="1"/>
+      <property name="forecast" type="empty">
+        <property name="layout" type="int" value="1"/>
+        <property name="days" type="int" value="5"/>
+      </property>
+      <property name="theme-dir" type="string" value="/nix/store/qvkyflm6wn5p04vkwj8n32a7ah2mfnfa-xfce4-weather-plugin-0.12.0/share/xfce4/weather/icons/liquid"/>
+      <property name="scrollbox" type="empty">
+        <property name="show" type="bool" value="true"/>
+        <property name="animate" type="bool" value="true"/>
+        <property name="lines" type="int" value="1"/>
+        <property name="color" type="string" value="rgba(0,0,0,0)"/>
+        <property name="use-color" type="bool" value="false"/>
+      </property>
+    </property>
+    <property name="plugin-6" type="string" value="systray">
+      <property name="hide-new-items" type="bool" value="false"/>
+      <property name="icon-size" type="int" value="0"/>
+      <property name="known-items" type="array">
+        <value type="string" value="TwinDesk_status_icon_1"/>
+        <value type="string" value="io.github.screwys.Rufin"/>
+        <value type="string" value="TelegramDesktop"/>
+        <value type="string" value="org.gajim.Gajim"/>
+        <value type="string" value="Free Download Manager"/>
+        <value type="string" value="zero-trust-client"/>
+        <value type="string" value="vlc"/>
+        <value type="string" value="Clementine"/>
+        <value type="string" value="obs"/>
+        <value type="string" value="blueman"/>
+      </property>
+      <property name="known-legacy-items" type="array">
+        <value type="string" value="requesting a wi-fi network address for “whiskas 1”…"/>
+        <value type="string" value="barcode-to-pc-server"/>
+        <value type="string" value="configuring wi-fi network connection “acc wifi”…"/>
+        <value type="string" value="system-config-printer"/>
+        <value type="string" value="veracrypt"/>
+        <value type="string" value="ethernet network connection “wired connection 1” active"/>
+        <value type="string" value="wi-fi network connection “whiskas 1” active: whiskas 1 (67%)"/>
+        <value type="string" value="wi-fi network connection “whiskas 1” active: whiskas 1 (69%)"/>
+        <value type="string" value="wi-fi network connection “whiskas 1” active: whiskas 1 (58%)"/>
+        <value type="string" value="wi-fi network connection “whiskas 1” active: whiskas 1 (52%)"/>
+        <value type="string" value="wi-fi network connection “whiskas 1” active: whiskas 1 (56%)"/>
+        <value type="string" value="wi-fi network connection “whiskas 1” active: whiskas 1 (75%)"/>
+        <value type="string" value="wi-fi network connection “whiskas 1” active: whiskas 1 (60%)"/>
+        <value type="string" value="wi-fi network connection “whiskas 1” active: whiskas 1 (59%)"/>
+        <value type="string" value="wi-fi network connection “whiskas 1” active: whiskas 1 (57%)"/>
+        <value type="string" value="wi-fi network connection “whiskas 1” active: whiskas 1 (62%)"/>
+        <value type="string" value="wi-fi network connection “whiskas 1” active: whiskas 1 (63%)"/>
+        <value type="string" value="wi-fi network connection “whiskas 1” active: whiskas 1 (65%)"/>
+        <value type="string" value="networkmanager applet"/>
+        <value type="string" value="wi-fi network connection “whiskas 1” active: whiskas 1 (61%)"/>
+      </property>
+      <property name="menu-is-primary" type="bool" value="false"/>
+      <property name="single-row" type="bool" value="false"/>
+      <property name="square-icons" type="bool" value="true"/>
+      <property name="symbolic-icons" type="bool" value="false"/>
+      <property name="hidden-items" type="array">
+        <value type="string" value="blueman"/>
+        <value type="string" value="TelegramDesktop"/>
+        <value type="string" value="org.gajim.Gajim"/>
+        <value type="string" value="zero-trust-client"/>
+        <value type="string" value="io.github.screwys.Rufin"/>
+        <value type="string" value="vlc"/>
+        <value type="string" value="obs"/>
+        <value type="string" value="Clementine"/>
+        <value type="string" value="Free Download Manager"/>
+      </property>
+    </property>
+    <property name="plugin-7" type="string" value="pulseaudio">
+      <property name="enable-keyboard-shortcuts" type="bool" value="true"/>
+      <property name="known-players" type="string" value="Brave;clementine;firefox;io.github.screwys.Rufin;librewolf;mpd-mpris;org.telegram.desktop;vlc;VSCodium"/>
+      <property name="show-notifications" type="bool" value="true"/>
+    </property>
+    <property name="plugin-8" type="string" value="power-manager-plugin"/>
+    <property name="plugin-9" type="string" value="notification-plugin"/>
+    <property name="plugin-14" type="string" value="separator">
+      <property name="expand" type="bool" value="false"/>
+      <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="plugin-3" type="string" value="xfce4-clipman-plugin"/>
+    <property name="plugin-15" type="string" value="tasklist">
+      <property name="show-labels" type="bool" value="false"/>
+      <property name="flat-buttons" type="bool" value="false"/>
+      <property name="show-handle" type="bool" value="false"/>
+      <property name="show-tooltips" type="bool" value="true"/>
+      <property name="show-only-minimized" type="bool" value="false"/>
+      <property name="include-all-workspaces" type="bool" value="false"/>
+    </property>
+    <property name="plugin-16" type="string" value="separator">
+      <property name="expand" type="bool" value="false"/>
+      <property name="style" type="uint" value="0"/>
+    </property>
+    <property name="clipman" type="empty">
+      <property name="tweaks" type="empty">
+        <property name="never-confirm-history-clear" type="bool" value="false"/>
+      </property>
+    </property>
+  </property>
+</channel>
